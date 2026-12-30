@@ -250,7 +250,7 @@ Events Analyzed: 47,686
 ## Author
 
 **NEATLABS™** — Security 360 LLC  
-eteran-Owned Small Business (SDVOSB)  
+Veteran-Owned Small Business (VOSB)  
 28+ Years Federal Cybersecurity & Technology
 
 ---
